@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block titulo %} Inicio {% endblock %}
+
+{% block contenido %}
+<div class="p-5 mb-4 bg-light rounded-3">
+    <div class="container-fluid py-5">
+        <h1 class="display-5 fw-bold">Bienvenido a AutoParts Miso</h1>
+        <p class="col-md-8 fs-4">
+            En AutoParts Miso, cada vehículo merece lo mejor. Nos dedicamos a ofrecer artículos y repuestos confiables, accesibles y de alta calidad para mantener tu automóvil en óptimas condiciones. 
+            Sabemos que detrás de cada volante hay una historia de esfuerzo, familia y pasión por el camino. 
+            Gracias por confiar en nosotros para acompañarte en cada trayecto.
+        </p>
+        <a href="{% url 'nosotros' %}" class="btn btn-success">
+            Más sobre nosotros
+        </a>
+    </div>
+</div>
+{% endblock %}

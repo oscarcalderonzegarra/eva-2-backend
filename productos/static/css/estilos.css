@@ -1,0 +1,23 @@
+
+
+
+.btn-miso { /*Para el boton del inicio con el link*/
+  background-color: #198754;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /*el espacio que da entre el ultimo objeto sobre él*/
+}
+
+main {  /*Hace que se baje al pie de pagina*/
+  flex: 1;
+}
+
+

@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+
+{% block titulo %}Listado de artículos{% endblock %}
+
+{% block contenido %}
+<div class="container mt-5">
+    <h1>Artículos ingresados</h1>
+    <p>Estos son los productos disponibles para vehículos. Cada uno representa calidad y confianza para nuestros clientes.</p>
+</div>
+
+<div class="card">
+    <div class="card-header">
+        <a class="btn btn-success" href="{% url 'crear' %}">Agregar Artículo</a>
+    </div>
+    <div class="card-body">
+        <h4 class="card-title">Lista de artículos</h4>
+        <div class="table-responsive">
+            <table class="table table-primary">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Descripción</th>
+                        <th>Precio</th>
+                        <th>Eliminar</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for articulo in articulos %}
+                    <tr>
+                        <td>{{ articulo.id }}</td>
+                        <td>{{ articulo.nombre }}</td>
+                        <td>{{ articulo.descripcion }}</td>
+                        <td>${{ articulo.precio }}</td>
+                        <td>
+                            <a class="btn btn-danger" href="{% url 'eliminar' articulo.id %}">Eliminar</a>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div class="card-footer text-muted">Artículos en stock</div>
+</div>
+{% endblock %}

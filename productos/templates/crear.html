@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block titulo %} Guardar Artículo{% endblock %}
+
+{% block contenido %}
+<div class="container mt-5">
+    <h1>Ingreso de productos</h1>
+    <p>Completa los siguientes datos para agregar un nuevo artículo de vehículo al sistema.
+    Este formulario nos ayuda a mantener un inventario claro y eficiente.</p>
+</div>
+
+<div class="card">
+    <div class="card-header">Ingresar artículo</div>
+    <div class="card-body">
+        <h4 class="card-title">Datos del producto</h4>
+        {% include "formulario.html" %}
+    </div>
+</div>
+{% endblock %}
+
